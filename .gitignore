@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pdf
+*.pyc
+.DS_Store
+**/.DS_Store
+ner.json
